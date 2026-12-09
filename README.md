@@ -53,5 +53,14 @@ background, so the episode is usable meanwhile.
 
 ## License
 
-[PolyForm Noncommercial License 1.0.0](LICENSE) — free to use, modify, and share
+This software, including its source code and precompiled binaries, is licensed under the
+[PolyForm Noncommercial License 1.0.0](LICENSE). It is free to use, modify, and share
 for **noncommercial** purposes.
+
+Commercial use, including internal business use, requires a separate commercial license from the copyright holder,
+unless the PolyForm Noncommercial License permits it.
+
+Downloading, installing, or copying the software free of charge does not grant permission for commercial use.
+
+To obtain a commercial license, contact the author on Bluesky:
+[@lestrrat.bsky.social](https://bsky.app/profile/lestrrat.bsky.social).
